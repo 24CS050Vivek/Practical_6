@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration Form</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background-color: #eef1f4;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      width: 400px;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+      padding: 25px 35px;
+    }
+
+    h2 {
+      text-align: center;
+      color: #333;
+      margin-bottom: 25px;
+      letter-spacing: 1px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: 600;
+      color: #444;
+    }
+
+    input[type="text"],
+    input[type="email"] {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 20px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 15px;
+      outline: none;
+      transition: 0.3s;
+    }
+
+    input[type="text"]:focus,
+    input[type="email"]:focus {
+      border-color: #007bff;
+      box-shadow: 0 0 5px rgba(0,123,255,0.3);
+    }
+
+    .option-group {
+      margin-bottom: 20px;
+    }
+
+    .option-group .options {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 8px;
+    }
+
+    .option-group .options label {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: normal;
+      color: #333;
+      cursor: pointer;
+    }
+
+    button {
+      width: 100%;
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 16px;
+      font-weight: 600;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background-color: #0056b3;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Registration Form</h2>
+    <form method="post" action="process.php">
+      
+      <label for="name">Full Name:</label>
+      <input id="name" name="Name" type="text" placeholder="Enter your full name" required>
+
+      <label for="email">Email Address:</label>
+      <input id="email" name="Email" type="email" placeholder="Enter your email" required>
+
+      <div class="option-group">
+        <label>Gender:</label>
+        <div class="options">
+          <label><input type="radio" name="Gender" value="Male" required> Male</label>
+          <label><input type="radio" name="Gender" value="Female"> Female</label>
+          <label><input type="radio" name="Gender" value="Other"> Other</label>
+        </div>
+      </div>
+
+      <div class="option-group">
+        <label>Hobbies:</label>
+        <div class="options">
+          <label><input type="checkbox" name="Hobbies[]" value="Reading"> Reading</label>
+          <label><input type="checkbox" name="Hobbies[]" value="Sports"> Sports</label>
+          <label><input type="checkbox" name="Hobbies[]" value="Music"> Music</label>
+        </div>
+      </div>
+
+      <button type="submit">Register</button>
+    </form>
+  </div>
+</body>
+</html>
